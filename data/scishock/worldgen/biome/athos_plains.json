@@ -72,9 +72,9 @@
       "mekanism:ore_osmium_middle",
       "mekanism:ore_tin_small",
       "spectrum:shimmerstone_ore",
-	  "scishock:boron_athos_placed",
-	  "scishock:lithium_athos_placed",
-	  "scishock:magnesium_athos_placed"
+      "scishock:boron_ore",
+      "scishock:lithium_ore",
+      "scishock:magnesium_ore"
     ],
     [],
     [
