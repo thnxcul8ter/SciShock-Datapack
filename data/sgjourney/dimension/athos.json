@@ -1,0 +1,52 @@
+{
+    "type": "sgjourney:athos",
+    "generator": {
+        "type": "minecraft:noise",
+        "settings": "sgjourney:athos",
+        "biome_source": {
+            "type": "minecraft:multi_noise",
+            "biomes": [
+                {
+                    "biome": "sgjourney:athos_forest",
+                    "parameters": {
+                        "temperature": 0,
+                        "humidity": 0,
+                        "continentalness": 0,
+                        "erosion": 0,
+                        "weirdness": 0,
+                        "depth": 0,
+                        "offset": 0
+                    }
+                },
+                {
+                    "biome": "scishock:athos_plains",
+                    "parameters": {
+                        "temperature": 0.3,
+                        "humidity": 0,
+                        "continentalness": 0,
+                        "erosion": 0,
+                        "weirdness": 0,
+                        "depth": 0,
+                        "offset": 0
+                    }
+                },
+                {
+                    "biome": "scishock:athos_snowy_taiga",
+                    "parameters": {
+                        "temperature": -0.5,
+                        "humidity": 0,
+                        "continentalness": 0,
+                        "erosion": [
+                            -1,
+                            0.55
+                        ],
+                        "weirdness": 0,
+                        "ridges": 0,
+                        "depth": 0,
+                        "offset": 0
+                    }
+                }
+            ]
+        }
+    }
+}
